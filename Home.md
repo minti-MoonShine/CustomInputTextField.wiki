@@ -1,15 +1,15 @@
 ### Welcome to the CustomInputTextField wiki!
 
-Purpose
+## Purpose
 CustomInputTextField is a class to provide Android InputLayout functionality in iOS like HintLabel, ErrorLabel.
 
-Supported OS & SDK Versions
+## Supported OS & SDK Versions
 Supported build target - iOS 8.0 (Xcode 7.3)
 
-ARC Compatibility
+## ARC Compatibility
 CustomInputTextField requires ARC.
 
-Installation
+## Installation
 
 1. Add CustomInputTextField in your Project.
 2. Drop UITextField in Storyboard or .xib and change it class to CustomInputTextField.
@@ -29,5 +29,9 @@ You can also write your own validation with following code
 And done....
 
 
-Questions   
+## Credits
+
+Inspiration from [FahimF's](https://github.com/FahimF) [FloatLabelFields](https://github.com/FahimF/FloatLabelFields) project.
+
+## Questions   
 Email: vyasmayank43@gmail.com
