@@ -13,8 +13,15 @@ CustomInputTextField requires ARC.
 
 1. Add CustomInputTextField in your Project.
 2. Drop UITextField in Storyboard or .xib and change it class to CustomInputTextField.
-3. Change values of IBInspectable as per your requirement.
+3. Change values of IBInspectable as per your requirement. You can change following custom properties to show hint, divider or error message.
 
+       hintTextColor  
+       hintActiveTextColor  
+       errorTextColor  
+       dividerColor  
+       hintFontSize  
+       errorFontSize  
+       errorText  
 
 4. For validation change in your ViewController make reference of textfield and in viewDidLoad write below method:
 
